@@ -1,16 +1,36 @@
-## Hi there 👋
+# 👋 Hi, I'm Joshua
 
-<!--
-**JoshuaMiller1682/JoshuaMiller1682** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 IT Support | Future Cloud & Network Engineer  
+🎓 WGU Student (Cloud & Network Engineering)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I'm Doing
+- Building my IT knowledge daily
+- Documenting everything on GitHub
+- Working toward certifications (A+, Network+, etc.)
+
+---
+
+## 📚 Current Focus
+- IT Foundations
+- Networking fundamentals
+- Troubleshooting skills
+
+---
+
+## 🔧 Tools I'm Using
+- Git & GitHub
+- Visual Studio Code
+- Microsoft 365
+- Active Directory (learning)
+
+---
+
+## 📂 My Work
+👉 [WGU Learning Repo](https://github.com/JoshuaMiller1682/wgu-start)
+
+---
+
+## 🎯 Goal
+Break into IT / Cloud and build a long-term career in tech.
